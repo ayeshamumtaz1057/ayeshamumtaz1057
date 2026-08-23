@@ -4,7 +4,7 @@
 </p>
 
 <h1 align="center">Ayesha Mumtaz 👋</h1>
-<p align="center"><b>AI/ML Engineer Aspirant | Data Analyst | Python Developer</b></p>
+<p align="center"><b> Data Analyst | SQL | Excel | Power BI | Python| open to internships </b></p>
 <p align="center">BS Information Technology (Class of 2028)</p>
 
  <p align="center"> <img src="https://komarev.com/ghpvc/?username=ayeshamumtaz1057&label=Profile%20Views&color=0891b2&style=flat-square" alt="Profile Views" /> <img src="https://img.shields.io/github/followers/ayeshamumtaz1057?label=Followers&style=flat-square&color=0891b2" alt="Followers" /> <img src="https://img.shields.io/github/stars/ayeshamumtaz1057?label=Total%20Stars&style=flat-square&color=0891b2" alt="Total Stars" /> </p>
@@ -13,9 +13,9 @@
 
 ## 🔭 About Me
 
-- Currently building: Python automation & data analysis pipelines that turn raw data into reports and actionable insights.
-- Learning: Advanced Pandas, SQL optimization, and introductory ML models.
-- Goal: Move toward AI/ML engineering and data platform work.
+- Currently building: Data analysis pipelines that turn raw data into reports and actionable insights.
+- Learning: sql,excel,python,power bi
+- Goal: Move toward data analyst
 - Location: Pakistan — open to remote collaboration.
 
 ---
