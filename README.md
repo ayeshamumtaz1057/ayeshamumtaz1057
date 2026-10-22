@@ -1,4 +1,4 @@
-<!-- Banner (optional) -->
+r<!-- Banner (optional) -->
 <p align="center">
   <img src="./banner.png" alt="banner" width="100%"/>
 </p>
@@ -6,6 +6,7 @@
 <h1 align="center">Ayesha Mumtaz 👋</h1>
 <p align="center"><b> Data Analyst | SQL | Excel | Power BI | Python| open to internships </b></p>
 <p align="center">BS Information Technology (Class of 2028)</p>
+
 
  <p align="center"> <img src="https://komarev.com/ghpvc/?username=ayeshamumtaz1057&label=Profile%20Views&color=0891b2&style=flat-square" alt="Profile Views" /> <img src="https://img.shields.io/github/followers/ayeshamumtaz1057?label=Followers&style=flat-square&color=0891b2" alt="Followers" /> <img src="https://img.shields.io/github/stars/ayeshamumtaz1057?label=Total%20Stars&style=flat-square&color=0891b2" alt="Total Stars" /> </p>
 
